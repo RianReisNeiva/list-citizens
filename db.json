@@ -1,0 +1,53 @@
+{
+  "citizens": [
+    {
+      "id": "1",
+      "name": "João da Silva",
+      "email": "joao.silva@email.com",
+      "birthDate": "2000-05-10",
+      "phone": "(71) 98888-1234"
+    },
+    {
+      "id": "2",
+      "name": "Maria Oliveira",
+      "email": "maria.oliveira@email.com",
+      "birthDate": "1995-11-20",
+      "phone": "(71) 97777-4567"
+    },
+    {
+      "id": "636b",
+      "name": "Rian",
+      "email": "rianreisneiva12@gmail.com",
+      "birthDate": "2004-04-26",
+      "phone": "74 988230565"
+    },
+    {
+      "id": "761c",
+      "name": "Lord",
+      "email": "rianreisneiva12@gmail.com",
+      "birthDate": "2025-09-30",
+      "phone": ""
+    },
+    {
+      "id": "0412",
+      "name": "YolkSupreme41",
+      "email": "josemanoelsilvadouradobastos@gmail.com",
+      "birthDate": "2025-09-29",
+      "phone": ""
+    },
+    {
+      "id": "9fa6",
+      "name": "Fora da curva",
+      "email": "foradacurva61@gmail.com",
+      "birthDate": "2025-09-28",
+      "phone": ""
+    },
+    {
+      "id": "7442",
+      "name": "Rian Reis Neiva",
+      "email": "rianreisneiva12@gmail.com",
+      "birthDate": "2025-09-28",
+      "phone": ""
+    }
+  ]
+}
